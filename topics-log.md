@@ -126,3 +126,4 @@ Format: date | category | focus keyword | slug
 2026-11-25 | Hiking Trails Guide | cherangani hills hike | cherangani-hills-hike
 2026-11-26 | Hiking Trails Guide | kakamega forest hike | kakamega-forest-hike
 2026-11-30 | Hiking Trails Guide | vuria peak hike | vuria-peak-hike
+2026-12-01 | Hiking Trails Guide | loita hills hike | loita-hills-hike
