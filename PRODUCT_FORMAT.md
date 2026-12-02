@@ -34,6 +34,10 @@ that product in place. Description, short description, Rank Math fields, tags an
 Image markers are swapped for the product's existing photos straight away. The old description is kept in
 `_hogh_prev_description` and under Revisions. Filename: `products/YYYY-MM-DD-update-<slug>.json`.
 
+Optional: `"update_id": 1478` finds the product by ID instead of permalink (use it for products whose URL has odd characters),
+and `"new_slug": "plain-ascii-slug"` changes the permalink (WordPress keeps the old slug and redirects the old URL).
+`name` renames the product (plain product name only).
+
 ## Update a product category
 
 ```json

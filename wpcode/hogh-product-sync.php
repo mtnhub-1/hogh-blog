@@ -142,14 +142,30 @@ if ( ! function_exists( 'hogh_ps_update_product' ) ) {
 	// Keeps the URL, status, price, stock, sizes, photos and attributes. The old description is kept in
 	// the meta field _hogh_prev_description (and under Revisions) so it can be restored.
 	function hogh_ps_update_product( $p, $file ) {
-		$slug = sanitize_title( $p['update_slug'] );
 		global $wpdb;
-		$id = (int) $wpdb->get_var( $wpdb->prepare(
-			"SELECT ID FROM {$wpdb->posts} WHERE post_type = 'product' AND post_status IN ('publish','draft','private','pending') AND post_name = %s LIMIT 1",
-			$slug
-		) );
+		$slug = sanitize_title( (string) ( $p['update_slug'] ?? '' ) );
+		if ( ! empty( $p['update_id'] ) ) {
+			// Look up by product ID (needed for products whose permalink has odd characters).
+			$id = (int) $p['update_id'];
+			if ( 'product' !== get_post_type( $id ) ) {
+				return 'update skipped (#' . $id . ' is not a product).';
+			}
+		} else {
+			$id = (int) $wpdb->get_var( $wpdb->prepare(
+				"SELECT ID FROM {$wpdb->posts} WHERE post_type = 'product' AND post_status IN ('publish','draft','private','pending') AND post_name = %s LIMIT 1",
+				$slug
+			) );
+		}
 		if ( ! $id ) {
 			return 'update skipped (no product with permalink "' . $slug . '").';
+		}
+		if ( ! empty( $p['new_slug'] ) ) {
+			// Change the permalink. WordPress records the old slug and redirects the old URL to the new one.
+			$new = sanitize_title( $p['new_slug'] );
+			if ( $new && ! hogh_ps_slug_taken( $new ) ) {
+				wp_update_post( array( 'ID' => $id, 'post_name' => $new ) );
+				$slug = $new;
+			}
 		}
 		$product = wc_get_product( $id );
 		if ( ! $product ) {

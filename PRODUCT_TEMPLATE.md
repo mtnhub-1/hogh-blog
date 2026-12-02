@@ -35,13 +35,14 @@ Stock is mostly thrifted (pre-owned) quality gear, with some new items; don't ca
 11. H2 "Frequently Asked Questions" + 4 Q&As as H3; keyword in at least one H3.
 12. WhatsApp CTA box (orange, green button) with a product-specific pre-filled message.
 
-## Rank Math rules (target 93+)
-- 900+ words in the description (minimum 620).
+## Rank Math rules (target: live 90+, local 94+)
+- 2,100-2,300 words in the description, all genuinely useful (live product scores run ~4 below local because of the free-version Content AI test).
+- The focus keyword must appear in the slug (Rank Math URL test). If the existing slug doesn't contain the natural keyword, use a keyword the slug does contain, or set new_slug.
 - Keyword density 1-1.5%; keyword in at least two H2s and one H3.
 - No bold or strong tags inside paragraphs.
 - Paragraphs under 120 words.
 - At least one internal link and one dofollow external link.
-- Check before committing: copy the file to a scratch JSON with `content` = `description` (each image marker swapped for a dummy `<img alt="[keyword]">`, since the owner's photos replace them), then run `python3 tools/rankmath_score.py <scratch.json>`. It must report 93+.
+- Check before committing: copy the file to a scratch JSON with `content` = `description` (each image marker swapped for a dummy `<img alt="[keyword]">`, since the owner's photos replace them), then run `python3 tools/rankmath_score.py <scratch.json>`. It must report 94+.
 
 ## Boxes (exact HTML)
 
