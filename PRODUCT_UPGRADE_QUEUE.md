@@ -10,6 +10,7 @@ Zip-off Cargo Pants (#1954) was the pilot: done 2026-12-02, local 94, live 90.
 
 | Status | ID | Slug | Current name | Words now | Notes |
 |---|---|---|---|---|---|
+| todo | 4638 | water-resistant-fleece-pants | Water Resistant Fleece Hiking Pants | ~900 | Published 2 Dec 2026, live score 85. Keep focus keyword "water resistant fleece pants" (matches slug) and SEO title "Water Resistant Fleece Pants in Kenya / Hiking Outdoor Gear Hub" with a pipe. Photos reused from Fleece Lined Summit Pants. |
 | todo | 1424 | (bold Unicode, see notes) | SaphiRose Lightweight Kids Rain Poncho | 71 | URL uses bold Unicode letters: set new_slug to a plain ASCII slug matching the focus keyword (WordPress redirects the old URL) |
 | todo | 1478 | (bold Unicode, see notes) | Scarpa Mens R-evolution Pro GTX Hiking Boots | 81 | URL uses bold Unicode letters: set new_slug to a plain ASCII slug matching the focus keyword (WordPress redirects the old URL) |
 | done 2026-12-02 (local 94) | 1545 | (bold Unicode, see notes) | Women's Winter Zip Up Hooded Puffer Vest | 84 | URL uses bold Unicode letters: set new_slug to a plain ASCII slug matching the focus keyword (WordPress redirects the old URL) |
