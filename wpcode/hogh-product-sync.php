@@ -248,7 +248,7 @@ if ( ! function_exists( 'hogh_ps_create_product' ) ) {
 		if ( is_array( $p ) && ! empty( $p['update_category'] ) ) {
 			return hogh_ps_update_category( $p, $file );
 		}
-		if ( is_array( $p ) && ! empty( $p['update_slug'] ) ) {
+		if ( is_array( $p ) && ( ! empty( $p['update_slug'] ) || ! empty( $p['update_id'] ) ) ) {
 			return hogh_ps_update_product( $p, $file );
 		}
 		if ( ! is_array( $p ) || empty( $p['name'] ) || empty( $p['description'] ) ) {
