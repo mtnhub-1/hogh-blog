@@ -9,8 +9,12 @@ Stock is mostly thrifted (pre-owned) quality gear, with some new items; don't ca
 
 ## SEO fields
 - focus_keyword: the plain, searchable product phrase.
-- meta_title: under 60 chars; keyword at the start + a number + a power word + positive sentiment.
-  Vary the pattern between products (not always "7 Reasons to...").
+- meta_title (Nov 2026 site audit rule, overrides the old "number + power word" pattern):
+  "[Product name] in Kenya | Hiking Outdoor Gear Hub" when it fits in ~60 chars; otherwise
+  "[Product name] | Nairobi, Kenya"; otherwise the product name alone. Never listicle or clickbait titles.
+  This costs the 3 title-readability points (number, power word, sentiment) in Rank Math.
+- name: the plain product name only. Never "Best", a year, or filler like "Durable".
+- Payments: mention only M-Pesa and cash on delivery.
 - slug: lowercase-hyphens, matching the focus keyword.
 - meta_description: 140-160 chars, includes keyword, Kenya context, ends with a call to action.
 - short_description: 2-3 sentences, includes the keyword, more than a one-line value prop. No WhatsApp mention.

@@ -127,8 +127,114 @@ if ( ! function_exists( 'hogh_product_sync_run' ) ) {
 	}
 }
 
+if ( ! function_exists( 'hogh_ps_set_rank_math' ) ) {
+	function hogh_ps_set_rank_math( $id, $p, $is_term = false ) {
+		foreach ( array( 'focus_keyword' => 'rank_math_focus_keyword', 'meta_title' => 'rank_math_title', 'meta_description' => 'rank_math_description' ) as $k => $meta ) {
+			if ( ! empty( $p[ $k ] ) ) {
+				$is_term ? update_term_meta( $id, $meta, sanitize_text_field( $p[ $k ] ) ) : update_post_meta( $id, $meta, sanitize_text_field( $p[ $k ] ) );
+			}
+		}
+	}
+}
+
+if ( ! function_exists( 'hogh_ps_update_product' ) ) {
+	// UPDATE MODE: rewrites an existing product's copy and SEO fields in place.
+	// Keeps the URL, status, price, stock, sizes, photos and attributes. The old description is kept in
+	// the meta field _hogh_prev_description (and under Revisions) so it can be restored.
+	function hogh_ps_update_product( $p, $file ) {
+		$slug = sanitize_title( $p['update_slug'] );
+		global $wpdb;
+		$id = (int) $wpdb->get_var( $wpdb->prepare(
+			"SELECT ID FROM {$wpdb->posts} WHERE post_type = 'product' AND post_status IN ('publish','draft','private','pending') AND post_name = %s LIMIT 1",
+			$slug
+		) );
+		if ( ! $id ) {
+			return 'update skipped (no product with permalink "' . $slug . '").';
+		}
+		$product = wc_get_product( $id );
+		if ( ! $product ) {
+			return 'update skipped (product #' . $id . ' could not be loaded).';
+		}
+		update_post_meta( $id, '_hogh_prev_description', $product->get_description() );
+		update_post_meta( $id, '_hogh_prev_short_description', $product->get_short_description() );
+		if ( ! empty( $p['name'] ) ) {
+			$product->set_name( wp_strip_all_tags( $p['name'] ) );
+		}
+		if ( ! empty( $p['description'] ) ) {
+			$desc = wp_kses_post( $p['description'] );
+			// Put the product's existing photos into the image markers straight away.
+			$thumb   = (int) $product->get_image_id();
+			$gallery = array_values( array_map( 'intval', $product->get_gallery_image_ids() ) );
+			foreach ( array( HOGH_PS_MARKER => $thumb, '<!--hogh-product-image-2-->' => $gallery[0] ?? 0, '<!--hogh-product-image-3-->' => $gallery[1] ?? 0 ) as $marker => $att ) {
+				$src = $att ? wp_get_attachment_image_url( $att, 'large' ) : '';
+				if ( $src && false !== strpos( $desc, $marker ) ) {
+					$alt  = get_post_meta( $att, '_wp_attachment_image_alt', true );
+					$desc = str_replace( $marker, '<img src="' . esc_url( $src ) . '" alt="' . esc_attr( $alt ) . '" style="width:100%; height:auto; border-radius:8px; margin:20px 0;" />', $desc );
+				}
+			}
+			$product->set_description( $desc );
+		}
+		if ( isset( $p['short_description'] ) && '' !== $p['short_description'] ) {
+			$product->set_short_description( wp_kses_post( $p['short_description'] ) );
+		}
+		$product->save();
+		if ( ! empty( $p['tags'] ) ) {
+			wp_set_object_terms( $id, array_map( 'sanitize_text_field', (array) $p['tags'] ), 'product_tag', false );
+		}
+		hogh_ps_set_rank_math( $id, $p );
+		if ( ! empty( $p['image_alts'] ) ) {
+			$alts   = array_values( array_map( 'sanitize_text_field', (array) $p['image_alts'] ) );
+			update_post_meta( $id, '_hogh_image_alts', $alts );
+			$images = array_values( array_filter( array_merge( array( (int) $product->get_image_id() ), array_map( 'intval', $product->get_gallery_image_ids() ) ) ) );
+			foreach ( $images as $i => $img ) {
+				$cur = trim( (string) get_post_meta( $img, '_wp_attachment_image_alt', true ) );
+				if ( '' === $cur || preg_match( '/^image\s*\d*$/i', $cur ) ) {
+					update_post_meta( $img, '_wp_attachment_image_alt', $alts[ min( $i, count( $alts ) - 1 ) ] );
+				}
+			}
+		}
+		update_post_meta( $id, '_hogh_updated_from', $file );
+		update_post_meta( $id, '_hogh_updated', current_time( 'mysql' ) );
+		return 'updated product #' . $id . ' (' . $slug . ').';
+	}
+}
+
+if ( ! function_exists( 'hogh_ps_update_category' ) ) {
+	// CATEGORY MODE: rewrites a product category's description and Rank Math fields in place.
+	// The old description is kept in the term meta field _hogh_prev_description.
+	function hogh_ps_update_category( $p, $file ) {
+		$term = get_term_by( 'slug', sanitize_title( $p['update_category'] ), 'product_cat' );
+		if ( ! $term ) {
+			return 'category update skipped (no product category with slug "' . $p['update_category'] . '").';
+		}
+		update_term_meta( $term->term_id, '_hogh_prev_description', $term->description );
+		$args = array();
+		if ( ! empty( $p['description'] ) ) {
+			$args['description'] = wp_kses_post( $p['description'] );
+		}
+		if ( ! empty( $p['name'] ) ) {
+			$args['name'] = wp_strip_all_tags( $p['name'] );
+		}
+		if ( $args ) {
+			$r = wp_update_term( $term->term_id, 'product_cat', $args );
+			if ( is_wp_error( $r ) ) {
+				return 'category update failed: ' . $r->get_error_message();
+			}
+		}
+		hogh_ps_set_rank_math( $term->term_id, $p, true );
+		update_term_meta( $term->term_id, '_hogh_updated_from', $file );
+		return 'updated category #' . $term->term_id . ' (' . $term->slug . ').';
+	}
+}
+
 if ( ! function_exists( 'hogh_ps_create_product' ) ) {
 	function hogh_ps_create_product( $p, $file ) {
+		if ( is_array( $p ) && ! empty( $p['update_category'] ) ) {
+			return hogh_ps_update_category( $p, $file );
+		}
+		if ( is_array( $p ) && ! empty( $p['update_slug'] ) ) {
+			return hogh_ps_update_product( $p, $file );
+		}
 		if ( ! is_array( $p ) || empty( $p['name'] ) || empty( $p['description'] ) ) {
 			return 'skipped (invalid JSON, or missing name or description).';
 		}
