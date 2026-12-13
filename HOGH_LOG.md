@@ -17,5 +17,7 @@ Newest entries go at the bottom of each section. One line per item.
 ## Spot checks (date | URL | result)
 
 ## Topic ideas parked
+- 2026-12-13 | gear | Brand-vs-brand comparison posts work: /lowa-vs-scarpa-boots/ went from 29 to 511 impressions and 3 to 25 clicks in 28 days (GSC, pos 5.1). On gear runs, prefer comparisons of brands HOGH stocks when GSC or Ubersuggest shows "X vs Y" queries (e.g. the "scarpa vs olay" / "lodge vs scarpa" queries already showing). Link each to the matching product category.
+- 2026-12-13 | refresh | /lukenya-hills-hike/ is at pos 7.6 with 215 impressions (GSC 28d): add links to it from 2-3 related Nairobi day-hike posts on the next blog refresh, to push it into the top 5.
 - 2026-12-13 | hike | "waterfalls in Kenya" hub post (links Karuru/Chania/Magura, Zaina, Ragia, Castle Forest-Kamweti, Lake Ellis-Nithi hike pages) | Ubersuggest KE 590/mo; GSC 28d "hiking trails near me with waterfalls" 8 imp pos 5.9 on /best-day-hikes-near-nairobi-for-beginners/; no post targets it | facts checked: Karuru 273 m in 3 tiers (117/26/130 m), KWS Aberdare citizen adult KSh 800 | skipped 13 Dec (GitHub push refused) - WRITE THIS NEXT on a hike run
 - 2026-12-13 | data only, check overlap with the inventory before using | GSC 28d (13 Dec): "lake ellis campsite mt kenya" 39 imp pos 52; "chogoria route"/"chogoria route mt kenya"/"mt kenya chogoria route" 10+10+9 imp pos 70-78; "best hiking trails" 157 imp pos 8.3; "hiking places in kenya" 24 imp pos 54 (pillar /best-hikes-in-kenya/ candidate for plan C)
