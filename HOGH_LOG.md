@@ -10,6 +10,7 @@ Newest entries go at the bottom of each section. One line per item.
 ## New posts (date | URL | type | country | keyword | evidence | live check)
 
 ## Refreshes and jobs (date | page type | URL | what changed | live check)
+- 2026-12-13 (manual run 14:56 UTC) | ALL THREE JOBS NOT DONE | hikingoutdoorhub.com is blocked by this cloud session's network policy (curl: proxy 403 connect_rejected; WebFetch: ENOTFOUND), so the inventory, hike-page URLs, product prices/stock, current page content, bridge-log and link checks could not be read. Skipped: hike post (parked "waterfalls in Kenya", still WRITE THIS NEXT), gear post, Sunday hub refresh (SEO plan C, /best-hikes-in-kenya/, still open). Fix: allow hikingoutdoorhub.com in the environment's network settings.
 
 ## SEO plan queue: done items (date | item letter | URL | what changed)
 
