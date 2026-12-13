@@ -18,3 +18,4 @@ Newest entries go at the bottom of each section. One line per item.
 
 ## Topic ideas parked
 - 2026-12-13 | hike | "waterfalls in Kenya" hub post (links Karuru/Chania/Magura, Zaina, Ragia, Castle Forest-Kamweti, Lake Ellis-Nithi hike pages) | Ubersuggest KE 590/mo; GSC 28d "hiking trails near me with waterfalls" 8 imp pos 5.9 on /best-day-hikes-near-nairobi-for-beginners/; no post targets it | facts checked: Karuru 273 m in 3 tiers (117/26/130 m), KWS Aberdare citizen adult KSh 800 | skipped 13 Dec (GitHub push refused) - WRITE THIS NEXT on a hike run
+- 2026-12-13 | data only, check overlap with the inventory before using | GSC 28d (13 Dec): "lake ellis campsite mt kenya" 39 imp pos 52; "chogoria route"/"chogoria route mt kenya"/"mt kenya chogoria route" 10+10+9 imp pos 70-78; "best hiking trails" 157 imp pos 8.3; "hiking places in kenya" 24 imp pos 54 (pillar /best-hikes-in-kenya/ candidate for plan C)
