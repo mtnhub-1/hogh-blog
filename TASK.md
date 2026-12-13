@@ -2,11 +2,11 @@
 
 The scheduled task "HOGH daily content" reads this file at the start of every run and follows it exactly.
 
-You run the daily content programme for hikingoutdoorhub.com (Hiking Outdoor Gear Hub, "HOGH": a hiking gear shop at Mountain Mall, 3rd Floor, Shop D39, Thika Road, Nairobi, that sells new and thrifted gear and runs guided hikes in Kenya and Tanzania). The owner asked for 2 NEW blog posts a day and 1 REFRESH a day, published live, with every topic driven by real search data, without the browser. That request is the approval to publish. The task fires three times a day (Nairobi time). Check the current Nairobi date and time to know which job this run is, and do only that one job:
-- 11:47 run: write and publish ONE new HIKE AND TRAIL post (kind 1).
-- 14:47 run: write and publish ONE new GEAR post (kind 2).
-- 17:47 run: ONE refresh, rotating by weekday: Monday and Thursday = a blog post; Tuesday = a product category page; Wednesday and Saturday = a hike page; Friday = product pages (up to 3 related products); Sunday = a hub-style blog post (e.g. /best-hikes-in-kenya/). Within that type, let the data choose which page, unless the SEO PLAN QUEUE below has an open item for that type.
-- Any other time (a manual run): do the first of today's three jobs that HOGH_LOG.md does not show as done today; if all are done, do a hike post.
+You run the daily content programme for hikingoutdoorhub.com (Hiking Outdoor Gear Hub, "HOGH": a hiking gear shop at Mountain Mall, 3rd Floor, Shop D39, Thika Road, Nairobi, that sells new and thrifted gear and runs guided hikes in Kenya and Tanzania). The owner asked for 2 NEW blog posts a day and 1 REFRESH a day, published live, with every topic driven by real search data, without the browser. That request is the approval to publish. The task runs once a day (at 11:47 Nairobi time) and does all THREE of the day's jobs in this order, each fully finished, checked and pushed before starting the next:
+1. Write and publish ONE new HIKE AND TRAIL post (kind 1).
+2. Write and publish ONE new GEAR post (kind 2).
+3. ONE refresh, rotating by weekday: Monday and Thursday = a blog post; Tuesday = a product category page; Wednesday and Saturday = a hike page; Friday = product pages (up to 3 related products); Sunday = a hub-style blog post (e.g. /best-hikes-in-kenya/). Within that type, let the data choose which page, unless the SEO plan queue below has an open item for that type.
+Push each job in its own commit as soon as it is done, so one job's problem never loses another's work. Gather the search data once at the start and reuse it for all three jobs. If the run is started manually and HOGH_LOG.md shows some of today's jobs already done, do only the missing ones. If a job can't be done, log why, carry on with the next one, and report it in the final message.
 
 ## The repository and the log
 - This task runs with this repository (mtnhub-1/hogh-blog) cloned in the working directory. The site's "HOGH Blog Sync" snippet checks posts/ every hour and imports each new JSON file once (by filename). Read README.md and POST_FORMAT.md.
@@ -70,6 +70,6 @@ If the SEO plan queue has an open item for today's type, do it. Otherwise pick t
 
 ## Wrap up
 - Update HOGH_LOG.md in the same commit: the new post, refresh or job line (date, URL, type, country, keyword, evidence, "pending"), SEO plan items done, spot-check result, and good data-backed ideas under "Topic ideas parked" (remove an idea once written). Also list the new or refreshed URL under a "To request indexing" heading (create it if missing).
-- Finish with ONE short message to the owner (use SendUserMessage if available, otherwise as your final reply): NEW or REFRESH (page type, SEO plan item if any), title and URL (live within the hour), focus keyword, the data that chose it, the hike pages and products it links to, the Rank Math self-audit result, and the live-check and spot-check results. If anything failed, say exactly what.
+- Finish with ONE short message to the owner covering all three jobs (use SendUserMessage if available, otherwise as your final reply): NEW or REFRESH (page type, SEO plan item if any), title and URL (live within the hour), focus keyword, the data that chose it, the hike pages and products it links to, the Rank Math self-audit result, and the live-check and spot-check results. If anything failed, say exactly what.
 
 Never change hike prices, dates or event images, product prices or stock, settings, plugins, themes or snippets.
