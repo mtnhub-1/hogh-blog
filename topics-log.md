@@ -128,3 +128,4 @@ Format: date | category | focus keyword | slug
 2026-11-30 | Hiking Trails Guide | vuria peak hike | vuria-peak-hike
 2026-12-01 | Hiking Trails Guide | loita hills hike | loita-hills-hike
 2026-12-02 | Hiking Trails Guide | oloolua forest hike | oloolua-forest-hike
+2026-12-14 | Hiking Trails Guide | waterfalls in Kenya | waterfalls-in-kenya
