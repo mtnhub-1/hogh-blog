@@ -131,3 +131,4 @@ Format: date | category | focus keyword | slug
 2026-12-14 | Hiking Trails Guide | waterfalls in Kenya | waterfalls-in-kenya
 2026-12-14 | Hiking Gear Guides | hiking shoes vs boots | hiking-shoes-vs-boots
 2026-12-15 | Hiking Trails Guide | Materuni waterfalls | materuni-waterfalls
+2026-12-15 | Hiking Gear Guides | safari clothes | safari-clothes-nairobi
