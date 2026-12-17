@@ -134,3 +134,4 @@ Format: date | category | focus keyword | slug
 2026-12-15 | Hiking Gear Guides | safari clothes | safari-clothes-nairobi
 2026-12-16 | Hiking Trails Guide | Kilimanjaro day hike | kilimanjaro-day-hike
 2026-12-16 | Hiking Gear Guides | winter clothes in Nairobi | winter-clothes-nairobi
+2026-12-17 | Hiking Trails Guide | Lake Ellis | lake-ellis-mount-kenya
