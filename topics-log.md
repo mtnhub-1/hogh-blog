@@ -137,3 +137,4 @@ Format: date | category | focus keyword | slug
 2026-12-17 | Hiking Trails Guide | Lake Ellis | lake-ellis-mount-kenya
 2026-12-17 | Hiking Gear Guides | camping chair | camping-chair-kenya
 2026-12-18 | Hiking Trails Guide | Chogoria route | chogoria-route-mt-kenya
+2026-12-18 | Hiking Gear Guides | choose a camping tent | how-to-choose-a-camping-tent
