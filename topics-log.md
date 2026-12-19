@@ -139,3 +139,4 @@ Format: date | category | focus keyword | slug
 2026-12-18 | Hiking Trails Guide | Chogoria route | chogoria-route-mt-kenya
 2026-12-18 | Hiking Gear Guides | choose a camping tent | how-to-choose-a-camping-tent
 2026-12-19 | Hiking Trails Guide | Sirimon route | sirimon-route-mt-kenya
+2026-12-19 | Hiking Gear Guides | hiking outfit for women | hiking-outfit-for-women
