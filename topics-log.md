@@ -142,3 +142,4 @@ Format: date | category | focus keyword | slug
 2026-12-19 | Hiking Gear Guides | hiking outfit for women | hiking-outfit-for-women
 2026-12-20 | Hiking Trails Guide | cost of climbing Mount Kenya | cost-of-climbing-mount-kenya
 2026-12-20 | Hiking Gear Guides | hiking pants | hiking-pants-kenya
+2026-12-21 | Hiking Trails Guide | Arusha National Park | arusha-national-park
