@@ -145,3 +145,4 @@ Format: date | category | focus keyword | slug
 2026-12-21 | Hiking Trails Guide | Arusha National Park | arusha-national-park
 2026-12-21 | Hiking Gear Guides | hiking outfit for men | hiking-outfit-for-men
 2026-12-22 | Hiking Trails Guide | Marangu route | marangu-route
+2026-12-22 | Hiking Gear Guides | camping mattress | camping-mattress-kenya
