@@ -150,3 +150,4 @@ Format: date | category | focus keyword | slug
 2026-12-23 | Hiking Gear Guides | hiking beanie | hiking-beanie
 2026-12-24 | Hiking Trails Guide | Lake Duluti | lake-duluti
 2026-12-24 | Hiking Gear Guides | raincoat | raincoat-guide-kenya
+2026-12-25 | Hiking Trails Guide | Point Lenana | point-lenana
