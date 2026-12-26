@@ -153,3 +153,4 @@ Format: date | category | focus keyword | slug
 2026-12-25 | Hiking Trails Guide | Point Lenana | point-lenana
 2026-12-25 | Hiking Gear Guides | hydration vest | hydration-vest-guide
 2026-12-26 | Hiking Trails Guide | Mount Longido | mount-longido
+2026-12-26 | Hiking Gear Guides | walking stick | walking-stick-vs-trekking-pole
