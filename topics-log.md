@@ -154,3 +154,4 @@ Format: date | category | focus keyword | slug
 2026-12-25 | Hiking Gear Guides | hydration vest | hydration-vest-guide
 2026-12-26 | Hiking Trails Guide | Mount Longido | mount-longido
 2026-12-26 | Hiking Gear Guides | walking stick | walking-stick-vs-trekking-pole
+2026-12-27 | Hiking Trails Guide | Aberdare National Park | aberdare-national-park
