@@ -156,3 +156,4 @@ Format: date | category | focus keyword | slug
 2026-12-26 | Hiking Gear Guides | walking stick | walking-stick-vs-trekking-pole
 2026-12-27 | Hiking Trails Guide | Aberdare National Park | aberdare-national-park
 2026-12-27 | Hiking Gear Guides | travel pillow | travel-pillow-guide
+2026-12-28 | Hiking Trails Guide | Mt Kipipiri | mt-kipipiri-guide
