@@ -159,3 +159,4 @@ Format: date | category | focus keyword | slug
 2026-12-28 | Hiking Trails Guide | Mt Kipipiri | mt-kipipiri-guide
 2026-12-28 | Hiking Gear Guides | rucksack | rucksack-vs-backpack
 2026-12-29 | Hiking Trails Guide | Mount Kenya National Park | mount-kenya-national-park
+2026-12-29 | Hiking Gear Guides | lightweight hiking boots | lightweight-hiking-boots-guide
