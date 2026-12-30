@@ -160,3 +160,4 @@ Format: date | category | focus keyword | slug
 2026-12-28 | Hiking Gear Guides | rucksack | rucksack-vs-backpack
 2026-12-29 | Hiking Trails Guide | Mount Kenya National Park | mount-kenya-national-park
 2026-12-29 | Hiking Gear Guides | lightweight hiking boots | lightweight-hiking-boots-guide
+2026-12-30 | Hiking Trails Guide | Shira Plateau | shira-plateau
