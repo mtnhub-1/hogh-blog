@@ -162,3 +162,4 @@ Format: date | category | focus keyword | slug
 2026-12-29 | Hiking Gear Guides | lightweight hiking boots | lightweight-hiking-boots-guide
 2026-12-30 | Hiking Trails Guide | Shira Plateau | shira-plateau
 2026-12-30 | Hiking Gear Guides | compression shorts | compression-shorts-for-hiking
+2026-12-31 | Hiking Trails Guide | best time to climb Kilimanjaro | best-time-to-climb-kilimanjaro
