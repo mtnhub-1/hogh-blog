@@ -165,3 +165,4 @@ Format: date | category | focus keyword | slug
 2026-12-31 | Hiking Trails Guide | best time to climb Kilimanjaro | best-time-to-climb-kilimanjaro
 2026-12-31 | Hiking Gear Guides | sun hat | sun-hat-vs-cap
 2027-01-01 | Hiking Trails Guide | Castle Forest | castle-forest-mt-kenya
+2027-01-01 | Hiking Gear Guides | merino wool | merino-wool-hiking-guide
