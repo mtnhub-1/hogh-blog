@@ -166,3 +166,4 @@ Format: date | category | focus keyword | slug
 2026-12-31 | Hiking Gear Guides | sun hat | sun-hat-vs-cap
 2027-01-01 | Hiking Trails Guide | Castle Forest | castle-forest-mt-kenya
 2027-01-01 | Hiking Gear Guides | merino wool | merino-wool-hiking-guide
+2027-01-02 | Hiking Trails Guide | Kijabe Hill | kijabe-hill-guide
