@@ -167,3 +167,4 @@ Format: date | category | focus keyword | slug
 2027-01-01 | Hiking Trails Guide | Castle Forest | castle-forest-mt-kenya
 2027-01-01 | Hiking Gear Guides | merino wool | merino-wool-hiking-guide
 2027-01-02 | Hiking Trails Guide | Kijabe Hill | kijabe-hill-guide
+2027-01-02 | Hiking Gear Guides | cargo pants | cargo-pants-for-hiking
